@@ -1,0 +1,61 @@
+{
+  "question": "Verify the safety and appropriateness of the prescribed medications for this patient based on UMMC Antimicrobial Guidelines.",
+  "age": 22,
+  "k": 5,
+  "patient": {
+    "name": "See Seng Hong",
+    "id": "P001",
+    "ward_room": "A101",
+    "gender": "Male",
+    "height": "160",
+    "weight": "78",
+    "blood_type": "O+"
+  },
+  "vitals": {
+    "date": "2025-11-01",
+    "temperature": "38.6",
+    "blood_pressure": "118/76",
+    "heart_rate": "105",
+    "spo2": "92",
+    "urine_output": "40",
+    "allergy_details": "None",
+    "renal_function": "Normal"
+  },
+  "labs": {
+    "creatinine": "1.2",
+    "egfr": "75",
+    "lactate": "1.8",
+    "wbc": "15"
+  },
+  "diagnosis": "Community-acquired pneumonia (suspected bacterial)",
+  "prescribed_medicines": [
+    {
+      "name": "Ceftriaxone",
+      "dose": "1",
+      "unit": "g",
+      "frequency": "Once a day",
+      "prn": false
+    },
+    {
+      "name": "Amoxicillin",
+      "dose": "1",
+      "unit": "g",
+      "frequency": "Three times a day",
+      "prn": false
+    },
+    {
+      "name": "Clarithromycin",
+      "dose": "500",
+      "unit": "mg",
+      "frequency": "Twice a day",
+      "prn": false
+    },
+    {
+      "name": "Paracetamol",
+      "dose": "1000",
+      "unit": "mg",
+      "frequency": "Every 6 hours",
+      "prn": true
+    }
+  ]
+}
